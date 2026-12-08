@@ -5,8 +5,8 @@ GOAL:
 
 CONSTRAINTS:
 - Repo OCAviation/OnChain-Aviation is live on main
-- Keep the public lock in AGENTS.md
-- No IA / Part 145 held / hangar / IronFleet on shop pages
+- Keep the E2 brand lock in AGENTS.md (8 Dec 2026)
+- No IA / SDVOSB / Part 145 as held / hangar claims
 - No customer financials or tails on the public site unless Mike already published them
 
 FILES:

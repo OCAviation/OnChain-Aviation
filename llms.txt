@@ -1,6 +1,6 @@
 # OnChain Aviation
 
-> Founder-operated, mobile Gulfstream maintenance based in Savannah, Georgia (KSAV), serving Part 91 and Part 135 operators across the United States. Aircraft management, calendar and hourly inspections, 24/7 AoG response, and owner-side pre-purchase inspection oversight and records audits on Gulfstream GIV through G800, including the G280. Veteran-Owned Small Business (VOSB). Records captured in IronFleet aviOS.
+> Founder-operated, mobile Gulfstream maintenance based in Savannah, Georgia (KSAV), serving Part 91 and Part 135 operators: mobile across the Southeast by road, elsewhere in the continental U.S. by arrangement. Aircraft management, calendar and hourly inspections, 24/7 AoG response, and owner-side pre-purchase inspection oversight and records audits on Gulfstream GIV through G800, including the G280. Veteran-Owned Small Business (VOSB). Records captured in IronFleet aviOS.
 
 Key facts:
 - Legal name: OnChain Aviation LLC (Georgia). Public location: Savannah, GA (KSAV).

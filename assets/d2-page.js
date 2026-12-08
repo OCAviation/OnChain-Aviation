@@ -73,6 +73,7 @@
       const btn = form.querySelector('button[type="submit"]');
       btn.disabled = true; btn.textContent = 'Sending…';
       const fd = new FormData(form); fd.delete('website');
+      try { const q = new URLSearchParams(location.search); fd.set('source_page', location.pathname); fd.set('source_referrer', document.referrer ? new URL(document.referrer).hostname : 'direct'); if (q.get('utm_source')) fd.set('source_campaign', [q.get('utm_source'), q.get('utm_medium'), q.get('utm_campaign')].filter(Boolean).join(' / ')); } catch (_) {}
       const payload = Object.fromEntries(fd.entries());
       payload._honey = '';
       fetch(form.dataset.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload) })
