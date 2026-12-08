@@ -41,6 +41,7 @@ Look
 - Type: Instrument Serif (display; one italic cognac phrase per headline, class `grad`), Instrument Sans (body, buttons), Space Mono (labels, data). Outfit is retired.
 - Grounds: dark `#0A0A0B` and paper `#FAFAF8`. Hairline rules, square corners, no shadows, no gradients on type or panels.
 - Photography: black and white, one hero photograph per page.
+- Logo (interim, 8 Dec 2026): the PAPI mark — four squares in service-color order over a runway line — with the Instrument Serif wordmark. Inline SVG `.brand-mark` in the header; files in `assets/logos/`. The boxed OA is retired.
 - Four colors, one job each. Use the tokens, not hex values:
 
 | Token | Job | Service |

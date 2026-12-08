@@ -122,8 +122,8 @@ ul,ol{list-style:none}
 .hdr-in{display:flex;justify-content:space-between;align-items:center;gap:var(--s-6);padding-block:var(--s-5);transition:padding var(--d-base) var(--ease-out)}
 .hdr.is-stuck .hdr-in{padding-block:var(--s-3)}
 .brand{display:flex;align-items:center;gap:12px}
-.brand-mark{width:32px;height:32px;border:1px solid var(--accent);color:var(--accent-lt);background:var(--accent-dim);display:grid;place-items:center;
-  font-family:var(--f-mono);font-size:10px;font-weight:700;letter-spacing:.04em;flex:none}
+.brand-mark{width:34px;height:auto;flex:none;color:var(--tx)}
+.brand-mark .g{fill:#4ECBA1}[data-theme="light"] .brand-mark .g{fill:#2EA882}
 .brand-name{font-family:var(--f-serif);font-size:22px;letter-spacing:.004em;white-space:nowrap;transition:font-size var(--d-base) var(--ease-out)}
 .hdr.is-stuck .brand-name{font-size:20px}
 .nav{display:flex;gap:var(--s-8)}
