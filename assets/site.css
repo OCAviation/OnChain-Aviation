@@ -1,14 +1,13 @@
-/* OnChain Aviation — site.css (merged 2026-10-19 from d2-prod.css + d2-page.css)
+/* OnChain Aviation — site.css · Brand E2 (2026-12-08) over the 2026-10-19 merge of d2-prod.css + d2-page.css
    Order: @font-face · tokens · reset · primitives · header/menu · home · sections · forms · footer · pages · journal · phase 4 · media (desktop-first) · print */
 @font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/InstrumentSerif-400.woff2") format("woff2")}
 @font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url("fonts/InstrumentSerif-400-italic.woff2") format("woff2")}
 @font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400 600;font-display:swap;src:url("fonts/InstrumentSans-400.woff2") format("woff2")}
 @font-face{font-family:"Space Mono";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/SpaceMono-400.woff2") format("woff2")}
 @font-face{font-family:"Space Mono";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/SpaceMono-700.woff2") format("woff2")}
-@font-face{font-family:"Outfit";font-style:normal;font-weight:300 700;font-display:swap;src:url("fonts/Outfit-var.woff2") format("woff2")}
 :root{--f-serif:"Instrument Serif",Georgia,"Times New Roman",serif;
   --f-sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --f-ui:"Outfit","Instrument Sans",system-ui,sans-serif;
+  --f-ui:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-mono:"Space Mono","SFMono-Regular",Menlo,monospace;
 
   
@@ -38,7 +37,7 @@
   
   --cognac:#C4813A;--cognac-lt:#D9A264;--cognac-dk:#9C5F27;
   --teal:#4ECBA1;--purple:#9B72CF;--amber:#E0A55A;
-  --aog:#D9543E;--aog-lt:#E68972;
+  --aog:#D95F4B;--aog-lt:#E68972;
   --paper:#FAFAF8;--paper-ink:#191817;
 
   
@@ -47,7 +46,7 @@
   --rule:rgba(239,236,230,.12);--rule-2:rgba(239,236,230,.07);
   --accent:var(--cognac);--accent-lt:var(--cognac-lt);
   --accent-dim:rgba(196,129,58,.10);--accent-line:rgba(196,129,58,.32);
-  --aog-dim:rgba(217,84,62,.09);--aog-line:rgba(217,84,62,.34);
+  --aog-dim:rgba(217,95,75,.09);--aog-line:rgba(217,95,75,.5);
   --grid:rgba(196,129,58,.055);
   --nav-bg:rgba(10,10,11,.88);
   --field:#0E0E10;
@@ -56,10 +55,10 @@
 [data-theme="light"]{--bg:#FAFAF8;--surface:#F3F3F0;--surface-2:#EFEFEC;
   --tx:#171614;--tx-2:#4A4741;--mut:#6B665D;
   --rule:rgba(23,22,20,.16);--rule-2:rgba(23,22,20,.085);
-  --accent:var(--cognac-dk);--accent-lt:#8F5A22;
+  --accent:#8F5621;--accent-lt:#8F5621;
   --accent-dim:rgba(156,95,39,.09);--accent-line:rgba(156,95,39,.34);
-  --teal:#1C7259;--purple:#6A47A0;--amber:#8F5A22;--aog:#B23A26;--aog-lt:#C24B36;
-  --aog-dim:rgba(178,58,38,.08);--aog-line:rgba(178,58,38,.32);
+  --teal:#1B6F56;--purple:#6240A8;--amber:#8F5621;--aog:#A33A2A;--aog-lt:#B8452F;
+  --aog-dim:rgba(163,58,42,.07);--aog-line:rgba(163,58,42,.5);
   --grid:rgba(156,95,39,.06);
   --nav-bg:rgba(250,250,248,.9);
   --field:#FFFFFF;
@@ -83,7 +82,7 @@ ul,ol{list-style:none}
 .d1{font-family:var(--f-serif);font-weight:400;font-size:var(--t-h1);line-height:.98;letter-spacing:-.015em;text-wrap:balance}
 .d2{font-family:var(--f-serif);font-weight:400;font-size:var(--t-h2);line-height:1.04;letter-spacing:-.012em;text-wrap:balance}
 .d3{font-family:var(--f-serif);font-weight:400;font-size:var(--t-h3);line-height:1.1;letter-spacing:-.008em}
-.grad{background:linear-gradient(92deg,var(--accent) 0%,var(--accent-lt) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.grad{color:var(--accent);font-style:italic}
 .lede{font-size:var(--t-lg);line-height:1.62;color:var(--tx-2);max-width:56ch}
 .label{color:var(--accent);margin-bottom:var(--s-5)}
 .skip{position:absolute;left:var(--s-4);top:-100px;z-index:var(--z-skip);background:var(--tx);color:var(--bg);padding:10px 14px;font-family:var(--f-ui);font-weight:500}
@@ -97,7 +96,7 @@ ul,ol{list-style:none}
 .btn-fill:hover{background:var(--accent-lt);color:#141312}
 .btn-line{border:1px solid var(--rule);color:var(--tx)}
 .btn-line:hover{border-color:var(--tx)}
-.btn-aog{border:1px solid var(--aog-line);color:var(--aog);background:var(--aog-dim)}
+.btn-aog{border:1px solid var(--aog-line);color:var(--aog);background:transparent}
 .btn-aog:hover{background:var(--aog);color:#fff;border-color:var(--aog)}
 .pulse{width:6px;height:6px;border-radius:50%;background:var(--aog);flex:none;box-shadow:0 0 0 0 rgba(217,84,62,.55);animation:pulse 2.6s var(--ease-out) infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 7px rgba(217,84,62,0)}100%{box-shadow:0 0 0 0 rgba(217,84,62,0)}}
@@ -217,7 +216,7 @@ ul,ol{list-style:none}
 .l-entry .h{font-family:var(--f-mono);font-size:10px;color:var(--mut);margin-top:3px}
 .l-entry .ok{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;color:var(--teal);white-space:nowrap}
 .l-foot{padding:12px 18px;font-family:var(--f-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);display:flex;justify-content:space-between;gap:var(--s-3);flex-wrap:wrap;border-top:1px solid var(--rule-2)}
-.paper,.proof,.principle{--bg:#FAFAF8;--surface:#F3F3F0;--surface-2:#EFEFEC;--tx:#191817;--tx-2:#4A4845;--mut:#6B6760;--rule:rgba(25,24,23,.14);--rule-2:rgba(25,24,23,.07);--accent:var(--cognac-dk);--accent-lt:var(--cognac);--accent-dim:rgba(156,95,39,.09);--accent-line:rgba(156,95,39,.34);--grid:rgba(25,24,23,.05);--field:#FFFFFF;background:var(--bg);color:var(--tx)}
+.paper,.proof,.principle{--bg:#FAFAF8;--surface:#F3F3F0;--surface-2:#EFEFEC;--tx:#191817;--tx-2:#4A4845;--mut:#6B6760;--rule:rgba(25,24,23,.14);--rule-2:rgba(25,24,23,.07);--accent:var(--cognac-dk);--accent-lt:var(--cognac);--accent-dim:rgba(156,95,39,.09);--accent-line:rgba(156,95,39,.34);--grid:rgba(25,24,23,.05);--field:#FFFFFF;--teal:#1B6F56;--purple:#6240A8;--amber:#8F5621;--aog:#A33A2A;--aog-lt:#B8452F;--aog-dim:rgba(163,58,42,.07);--aog-line:rgba(163,58,42,.5);background:var(--bg);color:var(--tx)}
 [data-theme="light"] .paper,[data-theme="light"] .proof,[data-theme="light"] .principle{background:#EFEFEC;border-block:1px solid var(--rule)}
 .proof .lede{color:var(--tx-2)}
 .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-16);align-items:center}
@@ -282,8 +281,8 @@ address{font-style:normal}
 .f-brand p{margin-top:var(--s-4);font-size:var(--t-sm);line-height:1.6;color:var(--tx-2);max-width:40ch}
 .f-tags{display:flex;gap:var(--s-2);flex-wrap:wrap;margin-top:var(--s-5)}
 .f-tags span{font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--rule);padding:5px 10px;color:var(--tx-2)}
-.f-tags .teal{border-color:rgba(78,203,161,.3);color:var(--teal)}
-.f-tags .purple{border-color:rgba(155,114,207,.3);color:var(--purple)}
+.f-tags .teal{border-color:color-mix(in srgb,var(--teal) 40%,transparent);color:var(--teal)}
+.f-tags .purple{border-color:color-mix(in srgb,var(--purple) 40%,transparent);color:var(--purple)}
 .f-tags .amber{border-color:var(--accent-line);color:var(--accent-lt)}
 .f-col h3{font-family:var(--f-mono);font-size:var(--t-micro);letter-spacing:.18em;text-transform:uppercase;color:var(--tx);margin-bottom:var(--s-4)}
 .f-col a{display:block;color:var(--tx-2);font-size:14px;padding:5px 0;transition:color var(--d-fast)}
@@ -469,7 +468,7 @@ address{font-style:normal}
 .home-close .contact-line a{color:var(--tx-2)}
 .btn.big{font-size:18px;padding:0 26px;min-height:56px}
 .aog-hero .phero-grid{align-items:center}
-.aog-card{border:1px solid var(--aog-line);background:var(--aog-dim);padding:var(--s-7);align-self:center}
+.aog-card{border:1px solid var(--aog-line);background:transparent;padding:var(--s-6);align-self:center}
 .aog-card .k{color:var(--aog);margin-bottom:var(--s-5)}
 .aog-card ol{display:grid;gap:var(--s-4);counter-reset:ac}
 .aog-card li{display:grid;grid-template-columns:28px 1fr;gap:2px 10px;align-items:baseline}
@@ -508,6 +507,30 @@ address{font-style:normal}
 .contact-page{padding-top:clamp(56px,8vw,96px)}
 .contact-page .sec-head{max-width:none}.contact-page h1{font-size:clamp(38px,1.1rem + 3.8vw,68px);max-width:22ch}
 .contact-page .cgrid{margin-top:var(--s-12)}
+
+/* ---------- Brand E2 (2026-12-08): four colors, one job each ----------
+   cognac = Aircraft Management / brand · red = AoG / live · green = Technical Services / verified · purple = Ops & AI Consulting / intelligence.
+   Color appears as a short rule, a label, a chip or a bar. Never as a background, a gradient or a card fill. */
+.tier{--svc:var(--accent)}.tier.aog{--svc:var(--aog)}.tier.tech{--svc:var(--teal)}.tier.ai{--svc:var(--purple)}
+.tier .n{color:var(--svc)}
+.tier .n::before{content:"";display:block;width:28px;height:2px;background:var(--svc);margin-bottom:var(--s-4)}
+.tier::after{background:var(--svc)}
+.tier:hover .go,.tier:focus-visible .go{color:var(--svc)}
+[data-svc="mgmt"],[data-svc="mgmt"] :is(.paper,.proof,.principle){--svc:var(--accent)}
+[data-svc="aog"],[data-svc="aog"] :is(.paper,.proof,.principle){--svc:var(--aog)}
+[data-svc="tech"],[data-svc="tech"] :is(.paper,.proof,.principle){--svc:var(--teal)}
+[data-svc="ai"],[data-svc="ai"] :is(.paper,.proof,.principle){--svc:var(--purple)}
+[data-svc] .label,[data-svc] .phero .crumb .here,[data-svc] .fit .k,[data-svc] .svc .n,[data-svc] .proc .n{color:var(--svc)}
+[data-svc] .inc li::before{background:var(--svc)}
+[data-svc] .phero h1::before{content:"";display:block;width:40px;height:2px;background:var(--svc);margin-bottom:var(--s-6)}
+.chip{display:inline-flex;align-items:center;gap:7px;font-family:var(--f-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;line-height:1.4;padding:4px 9px;border:1px solid var(--rule);color:var(--tx-2);white-space:nowrap}
+.chip::before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor;flex:none}
+.chip.ok{color:var(--teal);border-color:color-mix(in srgb,var(--teal) 45%,transparent)}
+.chip.live{color:var(--aog);border-color:color-mix(in srgb,var(--aog) 45%,transparent)}
+.chip.prog{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
+.chip.intel{color:var(--purple);border-color:color-mix(in srgb,var(--purple) 45%,transparent)}
+.l-entry .ok{padding:4px 9px;border:1px solid color-mix(in srgb,var(--teal) 45%,transparent)}
+.gg-links{display:flex;gap:var(--s-3);flex-wrap:wrap;margin-top:var(--s-8)}
 
 @media(max-width:1080px){
   .plat,.pgrid,.diff,.cgrid,.fgrid{gap:var(--s-12)}
